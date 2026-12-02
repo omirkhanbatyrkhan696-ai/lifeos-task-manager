@@ -23,12 +23,3 @@
 ## Құжаттама
 - [Activity: тапсырманы орындау](docs/analysis/activity-complete-task.png)
 - [Sequence: тапсырманы орындау](docs/analysis/sequence-complete-task.png)
-### Талдау
-- [Контекстік DFD](docs/analysis/dfd-context.png)
-- [DFD, 0-деңгей](docs/analysis/dfd-level0.png)
-- [DFD, 1-деңгей (тапсырманы орындау)](docs/analysis/dfd-level1.png)
-
-### Деректер қоры
-- [ER диаграммасы](docs/database/erd.png)
-- [SQL схемасы](docs/database/schema.sql)
-- [Сұраныс нәтижелері](docs/database/query-results.png)
